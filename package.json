@@ -1,0 +1,13 @@
+{
+  "name": "feishu-claude-bot",
+  "version": "1.0.0",
+  "description": "Feishu bot powered by Claude AI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
